@@ -16,7 +16,7 @@
           - vlan_id: 111
       tags:
         - deletevlan
-#Configure interface
+    #Configure interface
     - name: configure interface
       ios_interfaces:
         config:
